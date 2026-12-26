@@ -165,4 +165,4 @@
 ## 4. 포함된 실행파일 안내
 
 - [`laor_etf/allocation_lab/dist/AllocationLab.exe`](laor_etf/allocation_lab/dist/AllocationLab.exe): 기존 나스닥100 전략 연구실 (TQQQ·QLD·단기채 세후·PER·VIX·현금밴드 통합판)
-- [`laor_etf/allocation_lab/dist/VortexTrioLab.exe`](laor_etf/allocation_lab/dist/VortexTrioLab.exe): 최신 **`Steady-60 주간(24p) / 월간(18p) · Steady-40/50/60` 프리셋 + 양도세율 실시간 전환(`22% / 9% / 0%`) + 매수·매도점 마커(`▲/▼/◆`) + 양도세 22%(405조합)·9%(495조합) 2D 최적화 히트맵 + 5~25년 롤링 승률·연수익률 비교표** 통합판
+- [`laor_etf/allocation_lab/dist/VortexTrioLab.exe`](laor_etf/allocation_lab/dist/VortexTrioLab.exe): 최신 **`Steady-60 주간(24p) / 월간(18p) · Steady-40/50/60` 프리셋 + 양도세율 실시간 전환(`22% / 9% / 0%`) + 매수점(`▲`)·매도점(`▼`)·적립금 매수점(`●`) 개별 On/Off 토글 + 양도세 22%(405조합)·9%(495조합) 2D 최적화 히트맵 + 5~25년 롤링 승률·연수익률 비교표** 통합판
