@@ -177,7 +177,8 @@
 
 ---
 
-## 4. 포함된 실행파일 안내
+## 4. 포함된 실행파일 및 운용 문서 안내
 
+- [`STRATEGY_ALERT_PLAYBOOK.md`](STRATEGY_ALERT_PLAYBOOK.md): **Claude Duet 등 AI 에이전트 투입용 듀얼 계좌(법인 \$100k 거치·9% / 개인 \$100k+월\$1k·22%) 전략 명세 · 데이터 수집 · 매매/적립 주문 산출 · 완료 확인 전 1시간 주기 반복 독촉 알림 플레이북**
 - [`laor_etf/allocation_lab/dist/AllocationLab.exe`](laor_etf/allocation_lab/dist/AllocationLab.exe): 기존 나스닥100 전략 연구실 (TQQQ·QLD·단기채 세후·PER·VIX·현금밴드 통합판)
 - [`laor_etf/allocation_lab/dist/VortexTrioLab.exe`](laor_etf/allocation_lab/dist/VortexTrioLab.exe): 최신 **`Steady-60 주간(24p) / 월간(18p) · Steady-40/50/60` 프리셋 + 양도세율 실시간 전환(`22% / 9% / 0%`) + 매수점(`▲`)·매도점(`▼`)·적립금 매수점(`●`) 개별 On/Off 토글 + 2D 최적화 히트맵 3종(`22% 적립` / `9% 적립` / `9% 거치 $100k·$0`) + 5~25년 롤링 승률·연수익률 비교표** 통합판
